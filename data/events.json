@@ -1,29 +1,7 @@
 {
-  "updated": "2026-11-22T12:00:00.000000Z",
-  "count": 42,
+  "updated": "2026-12-06T12:00:00.000000Z",
+  "count": 44,
   "events": [
-    {
-      "id": "event-digital-healthcare-world-congress-2026-2026",
-      "title": "Digital Healthcare World Congress 2026",
-      "organiser": "Digital Healthcare World Congress",
-      "source_url": "https://digitalhealthcareworldcongress.com/",
-      "type": "Conference & expo",
-      "category": "Digital health",
-      "location": "Kensington Conference and Event Centre, London",
-      "format": "In person",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-24",
-      "cost": "Paid",
-      "summary": "Annual London conference and expo covering AI, digital health, medtech, IoT, pharma, genomics and healthcare IT, with speakers from major tech and health organisations.",
-      "means": "Primarily an international tech and vendor crowd rather than an NHS buyer crowd. Worth considering for networking with fellow suppliers and innovators, but less useful for direct NHS pipeline development.",
-      "tags": [
-        "digital health",
-        "AI",
-        "medtech"
-      ],
-      "status": "Upcoming",
-      "confidence": "medium"
-    },
     {
       "id": "event-giant-health-event-2026-2026",
       "title": "GIANT Health Event 2026",
@@ -174,6 +152,28 @@
         "AI",
         "procurement",
         "public sector"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
+      "id": "event-health-tech-alliance-parliament-healthtech-conference-2027-2027",
+      "title": "Health Tech Alliance Parliament & HealthTech Conference 2027",
+      "organiser": "Health Tech Alliance",
+      "source_url": "https://healthtechalliance.uk/events",
+      "type": "Conference",
+      "category": "Procurement & policy",
+      "location": "Portcullis House, Westminster, London",
+      "format": "In person",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-02",
+      "cost": "Members and invited guests; check with HTA",
+      "summary": "An afternoon conference hosted in the Houses of Parliament bringing together health tech stakeholders for keynotes, discussion and networking, with a focus on NHS procurement, medtech policy and value-based adoption. The 2027 edition is hosted by Dr Allison Gardner MP and supported by DHSC MedTech Directorate.",
+      "means": "This is a policy and advocacy day aimed at medtech and healthtech companies wanting to influence NHS adoption frameworks and procurement policy. Buyer crowd is thin; it is best used for relationship-building with DHSC and NHS England officials and MPs rather than pipeline generation.",
+      "tags": [
+        "NHS policy",
+        "MedTech",
+        "Parliament"
       ],
       "status": "Upcoming",
       "confidence": "high"
@@ -641,6 +641,28 @@
       "confidence": "high"
     },
     {
+      "id": "event-life-sciences-summit-2027-2027",
+      "title": "Life Sciences Summit 2027",
+      "organiser": "The Times and Sunday Times",
+      "source_url": "https://events.humanitix.com/life-sciences-summit-2027",
+      "type": "Conference",
+      "category": "Investment",
+      "location": "The News Building, London Bridge, London",
+      "format": "In person",
+      "start_date": "2027-05-13",
+      "end_date": "2027-05-13",
+      "cost": "Paid; check organiser for pricing",
+      "summary": "A half-day summit run by The Times bringing together senior figures from industry, academia, the NHS, government and investment to debate the priorities and barriers facing UK life sciences. The focus is on scaling companies, capital access and UK competitiveness.",
+      "means": "This is primarily an investment and policy crowd, not an NHS buyer crowd. It is worth attending if you are seeking investor visibility or want to hear senior government and NHS England thinking on life sciences strategy, but do not expect to meet procurement decision-makers on the day.",
+      "tags": [
+        "Life sciences",
+        "Investment",
+        "UK policy"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
       "id": "event-uk-biotech-day-2027-2027",
       "title": "UK Biotech Day 2027",
       "organiser": "UK Biotech Day",
@@ -771,6 +793,28 @@
       ],
       "status": "Upcoming",
       "confidence": "high"
+    },
+    {
+      "id": "event-healthx-intelligence-2027-2027",
+      "title": "HealthX Intelligence 2027",
+      "organiser": "Corvus Global Events",
+      "source_url": "https://corvusglobalevents.com/conference/healthx-intelligence",
+      "type": "Conference & expo",
+      "category": "AI in healthcare",
+      "location": "Holiday Inn London Kensington, London",
+      "format": "In person",
+      "start_date": "2027-09-08",
+      "end_date": "2027-09-09",
+      "cost": "Paid; check organiser for pricing",
+      "summary": "A two-day summit and expo bringing together healthcare, pharma, MedTech, diagnostics and AI leaders focused on digital transformation. Confirmed speakers include NHS England digital leads alongside representatives from Google Health and other large health system organisations.",
+      "means": "This is a mixed commercial and NHS audience spanning AI, MedTech and digital transformation, making it useful for founders looking to combine product demo opportunities with broader market intelligence. It is a newer, smaller event compared to Rewired or HETT, so the buyer density may be lower, but it has confirmed NHS England speaker presence.",
+      "tags": [
+        "Health AI",
+        "Digital transformation",
+        "MedTech"
+      ],
+      "status": "Upcoming",
+      "confidence": "medium"
     },
     {
       "id": "event-healthx-innovation-and-technology-show-2027-2027",
