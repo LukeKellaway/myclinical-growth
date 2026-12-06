@@ -1,8 +1,48 @@
 {
-  "updated": "2026-11-01",
+  "updated": "2026-12-06",
   "note": "Single source of truth for UK healthtech capital deals. Powers capital/tracker.html and the email capital-news section. Each deal: company, what, type (equity/debt/grant/exit), round, amount_gbp, date (YYYY-MM-DD), investors, directory_matches, acquirer_origin, source_url, confidence, status.",
-  "count": 82,
+  "count": 84,
   "deals": [
+    {
+      "key": "assuric-equity-2026-12",
+      "company": "Assuric",
+      "what": "\u00a32m seed round for AI-powered clinical safety and regulatory compliance platform for healthtech companies, led by Eka Ventures",
+      "type": "equity",
+      "round": "Seed",
+      "amount_gbp": 2000000,
+      "date": "2026-12-03",
+      "investors": [
+        "Eka Ventures",
+        "Founders Capital",
+        "Proximo Ventures",
+        "Entrepreneur First",
+        "Transpose Platform"
+      ],
+      "directory_matches": [
+        "Entrepreneur First (EF)"
+      ],
+      "acquirer_origin": null,
+      "source_url": "https://businesscloud.co.uk/news/nhs-doctor-and-ex-palantir-engineer-raise-2m-for-assuric/",
+      "confidence": "high",
+      "status": "published"
+    },
+    {
+      "key": "carleton-medical-exit-2026-12",
+      "company": "Carleton Medical",
+      "what": "100% acquisition by Asker Healthcare Group (Stockholm-listed); Carleton Medical is a UK-based distributor of specialist surgical laser fibres and systems for ENT, gynaecology and maxillofacial surgery",
+      "type": "exit",
+      "round": "Acquisition",
+      "amount_gbp": null,
+      "date": "2026-12-02",
+      "investors": [
+        "Asker Healthcare Group"
+      ],
+      "directory_matches": [],
+      "acquirer_origin": "overseas:Sweden",
+      "source_url": "https://www.investorsinhealthcare.com/articles/category/news/uk-asker-healthcare-group-acquires-surgical-laser-distributor-carleton-medical/",
+      "confidence": "high",
+      "status": "published"
+    },
     {
       "key": "alcyomics-exit-2026-10",
       "company": "Alcyomics",
