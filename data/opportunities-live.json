@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-09T23:59:24.178269Z",
-  "count": 2,
+  "updated": "2026-12-10T21:51:46.496176Z",
+  "count": 3,
   "opportunities": [
+    {
+      "id": "fts-117010-2026",
+      "title": "Framework Agreement for Provision of Telemedicine Services (PSR)",
+      "source": "Find a Tender",
+      "source_url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07cf43",
+      "buyer": "COUNTESS OF CHESTER HOSPITAL NHS FOUNDATION TRUST",
+      "type": "Framework",
+      "category": "Remote monitoring",
+      "value": "GBP 45,000,000",
+      "published": "2026-12-10T11:49:10Z",
+      "deadline": "2027-02-01T17:00:00Z",
+      "summary": "This Framework Agreement will provide access to specialist teledermatology, telemicrobiology and teleophthalmology services, reflecting the growing role of telemedicine in supporting the delivery of healthcare. Each area of telemedicine area will be established as a separate Lot,…",
+      "cpv": [
+        "85100000",
+        "85100000",
+        "85100000"
+      ],
+      "tags": [
+        "Framework"
+      ],
+      "means": ""
+    },
     {
       "id": "cf-02fa41e6-2df5-44d4-a12d-9204e822ea83-923307",
       "title": "Transitional Surge Beds Services",
