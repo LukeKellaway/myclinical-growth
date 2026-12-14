@@ -1,73 +1,7 @@
 {
-  "updated": "2026-12-06T12:00:00.000000Z",
+  "updated": "2026-12-14T12:00:00.000000Z",
   "count": 44,
   "events": [
-    {
-      "id": "event-giant-health-event-2026-2026",
-      "title": "GIANT Health Event 2026",
-      "organiser": "GIANT Health",
-      "source_url": "https://www.giant.health/",
-      "type": "Festival & expo",
-      "category": "Innovation & startups",
-      "location": "Business Design Centre, Islington, London",
-      "format": "In person",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-08",
-      "cost": "Paid; startup discounts",
-      "summary": "A health innovation festival of several shows-within-a-show, with 3,000-plus participants and 120-plus speakers across startups, investors and NHS innovators.",
-      "means": "Built for startups and innovators, with pitch and showcase formats. Suits early-stage founders wanting exposure and investor contacts. NHS-buyer density is lower than HETT or ConfedExpo.",
-      "tags": [
-        "Startups",
-        "Innovation",
-        "Investors"
-      ],
-      "status": "Upcoming",
-      "confidence": "high"
-    },
-    {
-      "id": "event-digifest-scotland-2026-2026",
-      "title": "DigiFest Scotland 2026",
-      "organiser": "FutureScot & DHI",
-      "source_url": "https://digifest.scot/index.php/digifest-2026/",
-      "type": "Conference",
-      "category": "Digital health",
-      "location": "University of Strathclyde, Glasgow",
-      "format": "In person",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "cost": "Paid; public sector rates",
-      "summary": "The anchor conference for Scotland's digital health and social care ecosystem, themed around turning ideas into action.",
-      "means": "The right event if Scotland is a target market, gathering the Scottish digital health and care community and its decision-makers. Less relevant if you focus only on NHS England.",
-      "tags": [
-        "Digital health",
-        "Scotland",
-        "Social care"
-      ],
-      "status": "Upcoming",
-      "confidence": "high"
-    },
-    {
-      "id": "event-genesis-conference-2026-2026",
-      "title": "Genesis Conference 2026",
-      "organiser": "One Nucleus",
-      "source_url": "https://www.genesisconference.com/",
-      "type": "Conference",
-      "category": "Innovation & startups",
-      "location": "Royal Society of Medicine, London",
-      "format": "In person",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "cost": "Paid (delegate tickets; exhibition space available)",
-      "summary": "The 26th annual London life science and healthcare networking conference organised by One Nucleus, attracting around 400 attendees for plenary talks, panels from key opinion leaders, one-to-one partnering sessions and an exhibition showcasing life science sector providers.",
-      "means": "A well-established networking and partnering event for the Cambridge and London life sciences cluster, weighted towards biotech and medtech founders, academics and investors rather than NHS operational buyers. Worth attending for startup founders seeking co-development partners or investor introductions, but not primarily an NHS commercial or digital health event.",
-      "tags": [
-        "life sciences",
-        "networking",
-        "partnering"
-      ],
-      "status": "Upcoming",
-      "confidence": "high"
-    },
     {
       "id": "event-health-social-care-and-life-sciences-policy-review-2026-year-in-",
       "title": "Health, social care and life sciences policy review: 2026 year in review",
@@ -707,6 +641,28 @@
       "confidence": "high"
     },
     {
+      "id": "event-digital-health-world-congress-2027-2027",
+      "title": "Digital Health World Congress 2027",
+      "organiser": "Digital Health World Congress",
+      "source_url": "https://digitalhealthcareworldcongress.com/",
+      "type": "Conference",
+      "category": "Digital health",
+      "location": "Kensington Conference and Events Centre, London",
+      "format": "In person",
+      "start_date": "2027-05-27",
+      "end_date": "2027-05-28",
+      "cost": "Paid (ticket price not publicly listed)",
+      "summary": "A two-day conference for approximately 200 delegates with 25 speakers, covering healthcare AI, digital health data, chronic disease management, diagnostics, patient flow and life sciences. Sessions include NHS and health-technology organisations.",
+      "means": "A smaller, more international conference than Rewired or HETT, drawing a mix of NHS, medtech and pharma delegates rather than a predominantly NHS buyer crowd. Worth considering for founders who want speaking opportunities or networking in a more intimate setting, but do not expect a dense NHS procurement audience.",
+      "tags": [
+        "Digital health",
+        "Health AI",
+        "MedTech"
+      ],
+      "status": "Upcoming",
+      "confidence": "medium"
+    },
+    {
       "id": "event-nhs-confedexpo-2027-2027",
       "title": "NHS ConfedExpo 2027",
       "organiser": "NHS Confederation and NHS England",
@@ -749,6 +705,28 @@
       ],
       "status": "Upcoming",
       "confidence": "medium"
+    },
+    {
+      "id": "event-king-s-fund-digital-health-and-ai-conference-2027-2027",
+      "title": "King's Fund Digital Health and AI Conference 2027",
+      "organiser": "The King's Fund",
+      "source_url": "https://www.kingsfund.org.uk/events/digital-health-ai-conference",
+      "type": "Conference",
+      "category": "AI in healthcare",
+      "location": "The King's Fund, London W1G 0AN",
+      "format": "In person",
+      "start_date": "2027-06-29",
+      "end_date": "2027-06-29",
+      "cost": "Starting at £100 + VAT",
+      "summary": "A one-day annual conference from The King's Fund examining where AI and digital technologies are adding genuine value in health and care, what is falling short, and what leadership and infrastructure changes are needed. Draws NHS England senior figures, CCIOs and policy leads.",
+      "means": "This is a policy and clinical leadership crowd rather than a commercial buyer event. Useful for founders who want to understand the NHS AI policy direction and build credibility with senior NHS clinical and strategic leaders, but it is not a sales floor.",
+      "tags": [
+        "Health AI",
+        "NHS policy",
+        "Digital health"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
     },
     {
       "id": "event-digital-health-summer-schools-2027-2027",
@@ -966,6 +944,28 @@
         "NHS procurement",
         "supply chain",
         "commercial frameworks"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
+      "id": "event-giant-health-event-2027-2027",
+      "title": "GIANT Health Event 2027",
+      "organiser": "GIANT Health",
+      "source_url": "https://www.giant.health/giant-2027",
+      "type": "Festival & expo",
+      "category": "Innovation & startups",
+      "location": "Business Design Centre, London N1 0QH",
+      "format": "In person",
+      "start_date": "2027-12-06",
+      "end_date": "2027-12-07",
+      "cost": "Paid (tiered tickets; free for some NHS attendees)",
+      "summary": "The UK's leading NHS innovation festival with four shows within a festival format: an NHS National Procurement Show, Innovating NHS Systems Congress, Future Hospital, and AI in Healthcare. Features a healthtech startup pitching competition in front of investors.",
+      "means": "A genuinely mixed crowd of NHS leaders, healthtech founders and investors in one room. The startup pitch show and investor presence make it one of the better UK events for early-stage founders seeking NHS validation and investor visibility at the same time. The December timing means it is late in the calendar year but tends to attract committed buyers.",
+      "tags": [
+        "Innovation",
+        "NHS procurement",
+        "Health AI"
       ],
       "status": "Upcoming",
       "confidence": "high"
