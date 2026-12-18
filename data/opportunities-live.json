@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T15:43:22.067961Z",
-  "count": 2,
+  "updated": "2026-12-18T11:54:19.675354Z",
+  "count": 1,
   "opportunities": [
     {
       "id": "fts-117010-2026",
@@ -21,25 +21,6 @@
       ],
       "tags": [
         "Framework"
-      ],
-      "means": ""
-    },
-    {
-      "id": "cf-02fa41e6-2df5-44d4-a12d-9204e822ea83-923307",
-      "title": "Transitional Surge Beds Services",
-      "source": "Contracts Finder",
-      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/02fa41e6-2df5-44d4-a12d-9204e822ea83",
-      "buyer": "Lincolnshire Community Health Services NHS Trust",
-      "type": "Tender",
-      "category": "Other digital health",
-      "value": "",
-      "published": "2026-12-03T11:19:28Z",
-      "deadline": "2026-12-31T12:00:00Z",
-      "summary": "Lincolnshire Community Health Services NHS Trust (LCHS) is seeking suitably qualified providers to deliver Transitional Surge Bed Services to support timely hospital discharge, improve patient flow and provide short-term care for patients who no longer require acute hospital trea…",
-      "cpv": [],
-      "tags": [
-        "Tender",
-        "Closes soon"
       ],
       "means": ""
     }
