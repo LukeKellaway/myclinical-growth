@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-18T11:54:19.675354Z",
-  "count": 1,
+  "updated": "2026-12-18T15:41:46.434441Z",
+  "count": 3,
   "opportunities": [
+    {
+      "id": "cf-017e7bdc-a2d6-48db-8905-388a067c91d3-925105",
+      "title": "Decontamination Managed Services for BTHFT & LTHT",
+      "source": "Contracts Finder",
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/017e7bdc-a2d6-48db-8905-388a067c91d3",
+      "buyer": "Leeds Teaching Hospitals NHS Trust",
+      "type": "Tender",
+      "category": "Other digital health",
+      "value": "GBP 383,120,861",
+      "published": "2026-12-18T13:06:47Z",
+      "deadline": "2027-02-15T12:00:00Z",
+      "summary": "Specification for the Provision of Sterile Services for Reusable Medical Devices for LTHT and BTHFT Additional information: The Tender will be live on 21/12/2026. To express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://hea…",
+      "cpv": [],
+      "tags": [
+        "Tender"
+      ],
+      "means": ""
+    },
+    {
+      "id": "fts-120322-2026",
+      "title": "Decontamination Managed Services for BTHFT & LTHT",
+      "source": "Find a Tender",
+      "source_url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d694",
+      "buyer": "Leeds Teaching Hospitals NHS Trust",
+      "type": "Tender",
+      "category": "Other digital health",
+      "value": "GBP 349,000,000",
+      "published": "2026-12-18T13:00:11Z",
+      "deadline": "2027-02-15T12:00:00Z",
+      "summary": "Provision of Sterile Services for Reusable Medical Devices",
+      "cpv": [],
+      "tags": [
+        "Tender"
+      ],
+      "means": ""
+    },
     {
       "id": "fts-117010-2026",
       "title": "Framework Agreement for Provision of Telemedicine Services (PSR)",
