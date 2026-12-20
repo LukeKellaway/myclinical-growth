@@ -1,29 +1,7 @@
 {
-  "updated": "2026-12-14T12:00:00.000000Z",
-  "count": 44,
+  "updated": "2026-12-20T12:00:00.000000Z",
+  "count": 49,
   "events": [
-    {
-      "id": "event-health-social-care-and-life-sciences-policy-review-2026-year-in-",
-      "title": "Health, social care and life sciences policy review: 2026 year in review",
-      "organiser": "techUK",
-      "source_url": "https://www.techuk.org/what-we-deliver/events/health-social-care-and-life-sciences-policy-review-2026-year-in-review.html",
-      "type": "Webinar",
-      "category": "Procurement & policy",
-      "location": "Online",
-      "format": "Online",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "cost": "Free",
-      "summary": "The end-of-year edition of techUK's quarterly digital health policy briefing, recapping developments across NHS England, DHSC, the MHRA and NICE.",
-      "means": "A good catch-up if you missed the quarterly editions. Useful for planning next year's NHS commercial activity around the policy direction.",
-      "tags": [
-        "Policy",
-        "Year in review",
-        "Online"
-      ],
-      "status": "Upcoming",
-      "confidence": "high"
-    },
     {
       "id": "event-hfma-procurement-forum-2027-2027",
       "title": "HFMA Procurement Forum 2027",
@@ -113,6 +91,28 @@
       "confidence": "high"
     },
     {
+      "id": "event-radvision-2027-the-nhs-imaging-transformation-conference-north-2",
+      "title": "RadVision 2027: The NHS Imaging Transformation Conference North",
+      "organiser": "Convenzis",
+      "source_url": "https://convenzis.co.uk/events/radvision-2027-february",
+      "type": "Conference",
+      "category": "Digital health",
+      "location": "etc.venues Manchester, 11 Portland Street, Manchester",
+      "format": "In person",
+      "start_date": "2027-02-03",
+      "end_date": "2027-02-03",
+      "cost": "Free for NHS; suppliers paid",
+      "summary": "A focused one-day conference for NHS radiology and imaging professionals exploring diagnostic demand, AI in imaging, workforce sustainability and service transformation. Runs alongside an exhibition of imaging technology providers.",
+      "means": "The room is NHS radiologists, radiographers, imaging network leaders and PACS managers, making it a niche but high-quality pipeline event for vendors selling AI diagnostics, imaging software or radiology workflow tools. If your product touches NHS imaging, this is worth it; if not, skip it.",
+      "tags": [
+        "NHS imaging",
+        "AI diagnostics",
+        "radiology"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
       "id": "event-european-healthcare-real-assets-conference-2027-2027",
       "title": "European Healthcare Real Assets Conference 2027",
       "organiser": "European Healthcare Investor Association (EHIA)",
@@ -130,6 +130,28 @@
         "Investment",
         "Healthcare real assets",
         "Private capital"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
+      "id": "event-sovereign-ai-summit-2027-2027",
+      "title": "Sovereign AI Summit 2027",
+      "organiser": "Cosine",
+      "source_url": "https://cosine.sh/events/sovereign-ai-summit",
+      "type": "Conference",
+      "category": "AI in healthcare",
+      "location": "60 Great Queen Street, Covent Garden, London",
+      "format": "In person",
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-04",
+      "cost": "Paid (pricing not publicly listed)",
+      "summary": "A one-day working summit focused on the UK's sovereign AI capability, bringing together government, public services, enterprise, researchers and investors to shape how AI is built, governed, bought and deployed across critical sectors including health.",
+      "means": "This is a government and enterprise policy crowd, not an NHS procurement room. Worth attending for founders who want to influence AI procurement policy or meet civil servants and investors shaping the public sector AI agenda, but do not expect direct NHS buyer access.",
+      "tags": [
+        "AI policy",
+        "public sector",
+        "government procurement"
       ],
       "status": "Upcoming",
       "confidence": "high"
@@ -375,6 +397,28 @@
       ],
       "status": "Upcoming",
       "confidence": "high"
+    },
+    {
+      "id": "event-hope-congress-2027-2027",
+      "title": "Hope Congress 2027",
+      "organiser": "Convenzis",
+      "source_url": "https://convenzis.co.uk/",
+      "type": "Conference",
+      "category": "Digital health",
+      "location": "The Midland Hotel, 16 Peter Street, Manchester",
+      "format": "In person",
+      "start_date": "2027-03-16",
+      "end_date": "2027-03-18",
+      "cost": "Free for NHS; suppliers paid",
+      "summary": "A multi-day NHS leadership and transformation conference run by Convenzis, bringing together senior NHS leaders and health and care professionals to address operational, digital and service delivery challenges.",
+      "means": "The audience is NHS operational and clinical leadership rather than procurement budget-holders. Useful for relationship-building and understanding NHS priorities, but less targeted than a dedicated digital or procurement event for vendors seeking active buying conversations.",
+      "tags": [
+        "NHS leadership",
+        "transformation",
+        "health policy"
+      ],
+      "status": "Upcoming",
+      "confidence": "medium"
     },
     {
       "id": "event-digital-health-rewired-2027-2027",
@@ -707,6 +751,28 @@
       "confidence": "medium"
     },
     {
+      "id": "event-path360-2027-the-nhs-pathology-strategy-conference-south-2027",
+      "title": "Path360 2027: The NHS Pathology Strategy Conference South",
+      "organiser": "Convenzis",
+      "source_url": "https://convenzis.co.uk/events",
+      "type": "Conference",
+      "category": "Digital health",
+      "location": "etc.venues Prospero House, 241 Borough High Street, London",
+      "format": "In person",
+      "start_date": "2027-06-29",
+      "end_date": "2027-06-29",
+      "cost": "Free for NHS; suppliers paid",
+      "summary": "The southern edition of the Path360 series, focused on NHS pathology strategy including digital pathology, lab consolidation, workforce and AI-driven diagnostics.",
+      "means": "A niche, single-day event for NHS pathology lab leaders, diagnostics network leads and digital pathology teams. Directly valuable for vendors selling digital pathology, LIMS, lab automation or pathology AI; too specialist for general digital health suppliers.",
+      "tags": [
+        "NHS pathology",
+        "digital pathology",
+        "diagnostics"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
       "id": "event-king-s-fund-digital-health-and-ai-conference-2027-2027",
       "title": "King's Fund Digital Health and AI Conference 2027",
       "organiser": "The King's Fund",
@@ -724,6 +790,28 @@
         "Health AI",
         "NHS policy",
         "Digital health"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
+      "id": "event-radvision-2027-the-nhs-imaging-transformation-conference-south-2",
+      "title": "RadVision 2027: The NHS Imaging Transformation Conference South",
+      "organiser": "Convenzis",
+      "source_url": "https://convenzis.co.uk/events",
+      "type": "Conference",
+      "category": "Digital health",
+      "location": "etc.venues Prospero House, 241 Borough High Street, London",
+      "format": "In person",
+      "start_date": "2027-06-30",
+      "end_date": "2027-06-30",
+      "cost": "Free for NHS; suppliers paid",
+      "summary": "The southern edition of the RadVision conference, bringing NHS radiology and imaging professionals together to address diagnostic demand, AI adoption and workforce sustainability, with an exhibition of imaging technology suppliers.",
+      "means": "Same buyer profile as the Manchester edition: NHS radiologists, imaging network leads and PACS managers from the South. Good targeted access for imaging AI or radiology software vendors without the travel to Manchester; a small but highly relevant room.",
+      "tags": [
+        "NHS imaging",
+        "AI diagnostics",
+        "radiology"
       ],
       "status": "Upcoming",
       "confidence": "high"
@@ -922,6 +1010,28 @@
         "Health data",
         "AI in healthcare",
         "Real-world evidence"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
+      "id": "event-p4h-health-procurement-and-supply-chain-summit-2027-2027",
+      "title": "P4H Health Procurement and Supply Chain Summit 2027",
+      "organiser": "P4H Health",
+      "source_url": "https://www.p4hhealthsummit.co.uk/",
+      "type": "Conference",
+      "category": "Procurement & policy",
+      "location": "TBC (previous editions held in England; 2026 edition confirmed UK)",
+      "format": "In person",
+      "start_date": "2027-10-07",
+      "end_date": "2027-10-07",
+      "cost": "Paid (pricing TBC for 2027)",
+      "summary": "An annual summit exploring the NHS procurement landscape and commercial opportunities, with speakers from NHS England, DHSC, NHS Innovation Accelerator, NHS London Procurement Partnership, and integrated care systems.",
+      "means": "This is the most targeted single event in the UK for reaching NHS procurement leads in one room, with representation from every major NHS procurement framework body. Founders at commercial stage who need to understand and access NHS buying routes should prioritise this.",
+      "tags": [
+        "NHS procurement",
+        "supply chain",
+        "commercial strategy"
       ],
       "status": "Upcoming",
       "confidence": "high"
