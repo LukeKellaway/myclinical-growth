@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-20T15:11:08.719815Z",
-  "count": 3,
+  "updated": "2026-12-21T14:01:39.222313Z",
+  "count": 4,
   "opportunities": [
+    {
+      "id": "fts-120871-2026",
+      "title": "BCU-CP-64445 PROVISION OF LEVEL 2 WEIGHT MANAGEMENT SUPPORT FOR BETSI CADWALADR HEALTH BOARD",
+      "source": "Find a Tender",
+      "source_url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d7c2",
+      "buyer": "Betsi Cadwaladr University Health Board",
+      "type": "Tender",
+      "category": "Other digital health",
+      "value": "GBP 250,000",
+      "published": "2026-12-21T12:40:53Z",
+      "deadline": "2027-01-28T12:00:00Z",
+      "summary": "Betsi Cadwaladr University Health Board (BCUHB) is looking to commission a service provider to deliver a digital Level 2 weight management service for adults, supporting them to lose weight, and learn how to maintain a healthier weight. This will form an integral part of the loca…",
+      "cpv": [
+        "85100000"
+      ],
+      "tags": [
+        "Tender"
+      ],
+      "means": ""
+    },
     {
       "id": "cf-017e7bdc-a2d6-48db-8905-388a067c91d3-925105",
       "title": "Decontamination Managed Services for BTHFT & LTHT",
