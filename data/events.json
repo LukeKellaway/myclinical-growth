@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T12:00:00.000000Z",
-  "count": 49,
+  "updated": "2026-12-27T12:00:00.000000Z",
+  "count": 52,
   "events": [
     {
       "id": "event-hfma-procurement-forum-2027-2027",
@@ -707,6 +707,28 @@
       "confidence": "medium"
     },
     {
+      "id": "event-nhs-health-and-care-expo-2027-2027",
+      "title": "NHS Health and Care Expo 2027",
+      "organiser": "The NHS Alliance and NHS England",
+      "source_url": "https://www.nhsconfedexpo.org",
+      "type": "Conference & expo",
+      "category": "Procurement & policy",
+      "location": "Manchester Central, Manchester",
+      "format": "In person",
+      "start_date": "2027-06-16",
+      "end_date": "2027-06-17",
+      "cost": "Free for NHS and public sector; commercial partners paid",
+      "summary": "The rebadged NHS ConfedExpo, delivered by The NHS Alliance and NHS England. The largest annual gathering of NHS senior leaders in the UK, with 6,800 or more delegates including 2,100 C-suite professionals and 200 or more partner organisations exhibiting.",
+      "means": "This is the single highest-density NHS buyer event in the calendar. The room is chief executives, ICS leads, clinical directors and trust boards. For founders with a commercial product ready for NHS scale, it is one of the most cost-effective ways to put your brand in front of the people who sign off budgets.",
+      "tags": [
+        "NHS leadership",
+        "Procurement",
+        "Policy"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
       "id": "event-nhs-confedexpo-2027-2027",
       "title": "NHS ConfedExpo 2027",
       "organiser": "NHS Confederation and NHS England",
@@ -1032,6 +1054,50 @@
         "NHS procurement",
         "supply chain",
         "commercial strategy"
+      ],
+      "status": "Upcoming",
+      "confidence": "high"
+    },
+    {
+      "id": "event-abhi-uk-healthtech-conference-2027-2027",
+      "title": "ABHI UK HealthTech Conference 2027",
+      "organiser": "Association of British HealthTech Industries (ABHI)",
+      "source_url": "https://www.abhi.org.uk/events/",
+      "type": "Conference",
+      "category": "MedTech",
+      "location": "TBC, United Kingdom",
+      "format": "In person",
+      "start_date": "2027-11-16",
+      "end_date": "2027-11-16",
+      "cost": "Paid; pricing TBC",
+      "summary": "ABHI's flagship annual conference for the UK healthtech industry, bringing together around 200 or more senior participants to hear from policymakers, system leaders and industry peers on NHS adoption, regulatory strategy, investment and commercial growth.",
+      "means": "The room is senior healthtech industry figures, ABHI member companies, policymakers and NHS commercial leads. It is primarily an industry and policy day rather than a direct sales environment, but very useful for understanding the regulatory and procurement landscape and meeting the trade association network.",
+      "tags": [
+        "HealthTech policy",
+        "NHS adoption",
+        "Regulation"
+      ],
+      "status": "Upcoming",
+      "confidence": "medium"
+    },
+    {
+      "id": "event-future-of-healthcare-2027-2027",
+      "title": "Future of Healthcare 2027",
+      "organiser": "New Statesman Media Group",
+      "source_url": "https://nsmg.eventsonlineregister.com/tc-events/future-of-healthcare-2027/",
+      "type": "Conference",
+      "category": "Procurement & policy",
+      "location": "One Birdcage Walk, London",
+      "format": "In person",
+      "start_date": "2027-11-16",
+      "end_date": "2027-11-16",
+      "cost": "Free for public sector; £145 private sector; £69 New Statesman subscribers",
+      "summary": "New Statesman's annual healthcare policy conference exploring government priorities, NHS delivery models and actionable solutions across workforce, digital innovation, prevention and social care. Brings together policymakers, NHS leaders, local government, clinicians and industry.",
+      "means": "This is principally a policy and advocacy event; the agenda is set by editorial themes rather than commercial sales priorities. Useful for founders who want to understand government direction and build relationships with NHS England and DHSC officials, but not a room packed with operational NHS buyers ready to procure.",
+      "tags": [
+        "NHS policy",
+        "Government",
+        "Digital innovation"
       ],
       "status": "Upcoming",
       "confidence": "high"
